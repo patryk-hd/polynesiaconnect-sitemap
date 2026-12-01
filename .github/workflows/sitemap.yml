@@ -3,8 +3,9 @@ name: Sitemap
 on:
   schedule:
     # Thursday 08:00 Tahiti (18:00 UTC), after the Thursday jobs routine and the evening before the Friday Facebook recap,
-    # which reads the new pages from state.json (Monday until 01/11/2026: the recap saw week-old data). Once a week:
-    # each run downloads ~1,500 pages from the site, which has a 20 GB monthly bandwidth cap (10 GB plan + 10 GB extra).
+    # which reads the new pages from state.json (Monday until 01/11/2026: the recap saw week-old data). Once a week.
+    # Light crawl since 01/12/2026: hubs + new pages + a quarter of the known pages each week, Brotli-compressed
+    # (~90 KB a page), ~2 requests/s; the site has a 20 GB monthly bandwidth cap.
     - cron: "0 18 * * 4"
   workflow_dispatch:
 
@@ -24,6 +25,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Brotli decoder
+        # Cloudflare sends uncompressed pages (~400 KB) to clients that only accept gzip
+        run: python3 -m pip install --quiet brotli
       - name: Crawl www.polynesiaconnect.com
         run: python3 crawl.py "${SITEMAP_BASE}"
         env:
@@ -32,7 +36,7 @@ jobs:
         run: |
           git config user.name "polynesiaconnect-sitemap[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs state.json changes.json
+          git add docs state.json changes.json crawl-memory.json
           if git diff --cached --quiet; then echo "no change"; exit 0; fi
           git commit -q -m "Sitemap $(date -u +%Y-%m-%d)"
           git push -q
