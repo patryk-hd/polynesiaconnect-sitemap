@@ -1,8 +1,8 @@
 {
 "/": {
 "first": "2026-10-01",
-"fp": "b22d2758a0e3e2f2",
-"lastmod": "2026-11-06"
+"fp": "16c70d62e0f707cf",
+"lastmod": "2026-12-17"
 },
 "/a-propos": {
 "first": "2026-10-31",
@@ -51,8 +51,8 @@
 },
 "/annonces": {
 "first": "2026-10-01",
-"fp": "9ffd72d6c7167bc1",
-"lastmod": "2026-11-06"
+"fp": "29b5cc88a6e050ae",
+"lastmod": "2026-12-17"
 },
 "/annonces/%c3%a0-vendre-dji-osmo-poket-4": {
 "first": "2026-11-06",
@@ -129,6 +129,11 @@
 "fp": "549ee511b3dbef30",
 "lastmod": "2026-11-06"
 },
+"/annonces/niua-accessoires-accessoires-t%c3%a9l%c3%a9phone-%c3%a0-tahiti": {
+"first": "2026-12-17",
+"fp": "3b82ed48c44037f5",
+"lastmod": "2026-12-17"
+},
 "/annonces/playstation-5-30th-anniversary": {
 "first": "2026-10-01",
 "fp": "9630c579feed8ddf",
@@ -144,10 +149,25 @@
 "fp": "7b84b1d1473bea55",
 "lastmod": "2026-12-11"
 },
+"/annonces/s%c3%a9same-ouvre-toi-jouets-tendances-en-polyn%c3%a9sie": {
+"first": "2026-12-17",
+"fp": "f54e69207868b6ef",
+"lastmod": "2026-12-17"
+},
+"/annonces/squishy-anti-stress-par-niua-polyn%c3%a9sie": {
+"first": "2026-12-17",
+"fp": "adc6ccaa969b9a0c",
+"lastmod": "2026-12-17"
+},
 "/annonces/stick-mobility-class": {
 "first": "2026-10-01",
 "fp": "bdb17996a10f0cd2",
 "lastmod": "2026-11-06"
+},
+"/annonces/vends-kayac": {
+"first": "2026-12-17",
+"fp": "489cc3d4acc7f0d4",
+"lastmod": "2026-12-17"
 },
 "/annonces/vente-urgente-2-moteurs-hors-bord-mercury-40-cv-bora-bora-90-000": {
 "first": "2026-11-06",
@@ -776,8 +796,8 @@
 },
 "/emploi": {
 "first": "2026-10-01",
-"fp": "afcaf935569707e1",
-"lastmod": "2026-11-06"
+"fp": "ae223e8d43a97966",
+"lastmod": "2026-12-17"
 },
 "/emploi/accompagnant-educatif-et-social-accompagnante-educative-et-sociale-faaa-834993": {
 "first": "2026-11-20",
@@ -964,6 +984,11 @@
 "fp": "bd4452fe2aeb7489",
 "lastmod": "2026-11-27"
 },
+"/emploi/agent-agente-de-reservation-voyages-papeete-835676": {
+"first": "2026-12-17",
+"fp": "65535137bec3c901",
+"lastmod": "2026-12-17"
+},
 "/emploi/agent-agente-de-securite-papetoai-833968": {
 "first": "2026-10-15",
 "fp": "616232f4e609ae89",
@@ -988,6 +1013,11 @@
 "first": "2026-11-27",
 "fp": "44c8a23f7b7154d7",
 "lastmod": "2026-11-27"
+},
+"/emploi/agent-agente-dentretien-de-locaux-papeete-835646": {
+"first": "2026-12-17",
+"fp": "9518d7966b3278df",
+"lastmod": "2026-12-17"
 },
 "/emploi/agent-agente-dentretien-de-piscines-et-spas-papeete-834399": {
 "first": "2026-10-31",
@@ -1049,6 +1079,11 @@
 "fp": "2a41929f5cbdedea",
 "lastmod": "2026-12-11"
 },
+"/emploi/aide-comptable-papara-835771": {
+"first": "2026-12-17",
+"fp": "3097478ee948032f",
+"lastmod": "2026-12-17"
+},
 "/emploi/aide-comptable-papeete-834829": {
 "first": "2026-11-12",
 "fp": "8c98d1c3715cd7d3",
@@ -1099,10 +1134,20 @@
 "fp": "7728229ce66f02a9",
 "lastmod": "2026-11-06"
 },
+"/emploi/aide-maternel-maternelle-en-garderie-punaauia-835733": {
+"first": "2026-12-17",
+"fp": "0da1c74d4bedc709",
+"lastmod": "2026-12-17"
+},
 "/emploi/analyste-developpeur-developpeuse-papeete-835422": {
 "first": "2026-12-11",
 "fp": "8b327f317faf4b9d",
 "lastmod": "2026-12-11"
+},
+"/emploi/approvisionneur-superviseur-approvisionneuse-superviseuse-punaauia-835764": {
+"first": "2026-12-17",
+"fp": "468fa72ec86c802c",
+"lastmod": "2026-12-17"
 },
 "/emploi/architecte-chef-de-projet-arue-834906": {
 "first": "2026-11-20",
@@ -1148,6 +1193,11 @@
 "first": "2026-11-27",
 "fp": "e1c134830cdd7c0c",
 "lastmod": "2026-11-27"
+},
+"/emploi/assistant-assistante-administratif-et-commercial-papeete-835767": {
+"first": "2026-12-17",
+"fp": "6f36e58da54cabe6",
+"lastmod": "2026-12-17"
 },
 "/emploi/assistant-assistante-administratif-et-financier-charge-e-de-communication-papeet": {
 "first": "2026-12-04",
@@ -1269,6 +1319,11 @@
 "fp": "1ec15b2a897a4ef7",
 "lastmod": "2026-11-06"
 },
+"/emploi/assistant-assistante-du-directeur-de-la-restauration-punaauia-835768": {
+"first": "2026-12-17",
+"fp": "39e87b5ac033f408",
+"lastmod": "2026-12-17"
+},
 "/emploi/assistant-assistante-du-directeur-technique-anau-834716": {
 "first": "2026-11-12",
 "fp": "41ff199d0ac0bbe9",
@@ -1308,6 +1363,11 @@
 "first": "2026-12-04",
 "fp": "f180e35633e62e94",
 "lastmod": "2026-12-04"
+},
+"/emploi/assistant-assistante-qhse-papeete-835685": {
+"first": "2026-12-17",
+"fp": "92d692251604bbbc",
+"lastmod": "2026-12-17"
 },
 "/emploi/assistant-assistante-qualite-securite-et-environnement-pirae-834092": {
 "first": "2026-10-15",
@@ -1409,6 +1469,11 @@
 "fp": "d2d2e7425f653752",
 "lastmod": "2026-11-12"
 },
+"/emploi/attache-commercial-attachee-commerciale-sedentaire-faaa-835737": {
+"first": "2026-12-17",
+"fp": "5f5d70c1a28cc821",
+"lastmod": "2026-12-17"
+},
 "/emploi/attache-technico-commercial-attachee-technico-commerciale-arue-835109": {
 "first": "2026-11-27",
 "fp": "56e4c405830e154a",
@@ -1484,6 +1549,11 @@
 "fp": "284ce05c3b41de05",
 "lastmod": "2026-11-06"
 },
+"/emploi/boulanger-boulangere-faaa-835654": {
+"first": "2026-12-17",
+"fp": "0fa04d7ab7626666",
+"lastmod": "2026-12-17"
+},
 "/emploi/boulanger-boulangere-paea-833948": {
 "first": "2026-10-15",
 "fp": "126813cbede3e00e",
@@ -1513,6 +1583,11 @@
 "first": "2026-11-27",
 "fp": "f73525420c9d4b42",
 "lastmod": "2026-11-27"
+},
+"/emploi/caissier-caissiere-en-libre-service-taravao-835653": {
+"first": "2026-12-17",
+"fp": "9dcbdf9923433557",
+"lastmod": "2026-12-17"
 },
 "/emploi/caissier-caissiere-polyvalent-e-en-libre-service-afaahiti-835309": {
 "first": "2026-12-04",
@@ -1719,6 +1794,11 @@
 "fp": "4f59fe41268e5b79",
 "lastmod": "2026-11-20"
 },
+"/emploi/charge-chargee-des-applications-informatiques-hospitalieres-pirae-835651": {
+"first": "2026-12-17",
+"fp": "436ebbae4b45dc56",
+"lastmod": "2026-12-17"
+},
 "/emploi/charge-chargee-des-etats-financiers-et-prudentiels-papeete-835054": {
 "first": "2026-11-20",
 "fp": "95b9298d3fb10d34",
@@ -1743,6 +1823,11 @@
 "first": "2026-12-11",
 "fp": "368c27ebd873682c",
 "lastmod": "2026-12-11"
+},
+"/emploi/chauffeur-chauffeuse-de-transport-de-personnes-a-mobilite-reduite-papeete-835736": {
+"first": "2026-12-17",
+"fp": "523efa4ad95d21e5",
+"lastmod": "2026-12-17"
 },
 "/emploi/chauffeur-chauffeuse-de-transport-de-touristes-fakarava-834245": {
 "first": "2026-10-22",
@@ -1793,6 +1878,11 @@
 "first": "2026-11-20",
 "fp": "2e62e923da41b982",
 "lastmod": "2026-11-20"
+},
+"/emploi/chauffeur-livreur-preparateur-chauffeuse-livreuse-preparatrice-de-commandes-papa": {
+"first": "2026-12-17",
+"fp": "a4e4b5e09b1a6552",
+"lastmod": "2026-12-17"
 },
 "/emploi/chauffeur-livreur-preparateur-chauffeuse-livreuse-preparatrice-de-commandes-tara": {
 "first": "2026-12-04",
@@ -1974,6 +2064,16 @@
 "fp": "fdf03da82126cc32",
 "lastmod": "2026-11-12"
 },
+"/emploi/chef-de-rang-barman-anau-835759": {
+"first": "2026-12-17",
+"fp": "7e4deef50ec5b5ce",
+"lastmod": "2026-12-17"
+},
+"/emploi/chef-de-rang-barman-anau-835761": {
+"first": "2026-12-17",
+"fp": "7e4deef50ec5b5ce",
+"lastmod": "2026-12-17"
+},
 "/emploi/chef-de-rang-faaa-834096": {
 "first": "2026-10-15",
 "fp": "ede478b85269a4c8",
@@ -2023,6 +2123,11 @@
 "first": "2026-12-11",
 "fp": "4127fbec66645bd2",
 "lastmod": "2026-12-11"
+},
+"/emploi/chef-dequipe-proprete-papeete-835772": {
+"first": "2026-12-17",
+"fp": "143177ba2e24a30d",
+"lastmod": "2026-12-17"
 },
 "/emploi/chef-dequipe-securite-ssiap-2-faaa-834584": {
 "first": "2026-11-06",
@@ -2109,6 +2214,11 @@
 "fp": "c3d6453d2bef2b0d",
 "lastmod": "2026-11-06"
 },
+"/emploi/commis-commise-de-bar-anau-835735": {
+"first": "2026-12-17",
+"fp": "c3d6453d2bef2b0d",
+"lastmod": "2026-12-17"
+},
 "/emploi/commis-commise-de-bar-tetiaroa-835240": {
 "first": "2026-12-04",
 "fp": "5695d397330e0aa7",
@@ -2133,6 +2243,11 @@
 "first": "2026-11-20",
 "fp": "3097bde89b23172f",
 "lastmod": "2026-11-20"
+},
+"/emploi/commis-commise-de-cuisine-papeete-835778": {
+"first": "2026-12-17",
+"fp": "3097bde89b23172f",
+"lastmod": "2026-12-17"
 },
 "/emploi/commis-commise-de-cuisine-papetoai-834801": {
 "first": "2026-11-12",
@@ -2174,6 +2289,11 @@
 "fp": "5f3249499a2048da",
 "lastmod": "2026-11-20"
 },
+"/emploi/commis-de-salle-tournant-commise-de-salle-tournante-papeete-835693": {
+"first": "2026-12-17",
+"fp": "531ecd245694dd8f",
+"lastmod": "2026-12-17"
+},
 "/emploi/community-manager-papeete-834753": {
 "first": "2026-11-12",
 "fp": "ab661ada238cac87",
@@ -2193,6 +2313,11 @@
 "first": "2026-11-20",
 "fp": "d7a955ffe08a27a2",
 "lastmod": "2026-11-20"
+},
+"/emploi/comptable-en-hotellerie-tikehau-835690": {
+"first": "2026-12-17",
+"fp": "ecd3faea01164193",
+"lastmod": "2026-12-17"
 },
 "/emploi/comptable-fournisseurs-papeete-834185": {
 "first": "2026-10-19",
@@ -2289,6 +2414,11 @@
 "fp": "f143d9d839e1848c",
 "lastmod": "2026-11-12"
 },
+"/emploi/conseiller-conseillere-clientele-en-assurances-papeete-835765": {
+"first": "2026-12-17",
+"fp": "fc86a0a8a8365ec9",
+"lastmod": "2026-12-17"
+},
 "/emploi/conseiller-conseillere-clientele-recouvrement-professionnels-papeete-834069": {
 "first": "2026-10-15",
 "fp": "530a048186b556d9",
@@ -2314,6 +2444,16 @@
 "fp": "fef4d0c0a726fc4c",
 "lastmod": "2026-12-04"
 },
+"/emploi/conseiller-conseillere-en-organisation-gestion-des-patients-pirae-835639": {
+"first": "2026-12-17",
+"fp": "53f5d427a2eae79f",
+"lastmod": "2026-12-17"
+},
+"/emploi/conseiller-conseillere-en-organisation-gestion-financiere-pirae-835636": {
+"first": "2026-12-17",
+"fp": "460a29b9c8e3fa2f",
+"lastmod": "2026-12-17"
+},
 "/emploi/conseiller-conseillere-en-pieces-de-rechange-automobiles-papeete-835481": {
 "first": "2026-12-11",
 "fp": "af907054338ea91a",
@@ -2333,6 +2473,16 @@
 "first": "2026-10-22",
 "fp": "6b77f63ea2319059",
 "lastmod": "2026-11-06"
+},
+"/emploi/coordinateur-coordinatrice-de-parcours-de-soins-papeete-835738": {
+"first": "2026-12-17",
+"fp": "05db0b8679653d19",
+"lastmod": "2026-12-17"
+},
+"/emploi/coordinateur-coordinatrice-de-projets-jeunesse-papetoai-835706": {
+"first": "2026-12-17",
+"fp": "4babfac0357a7b3b",
+"lastmod": "2026-12-17"
 },
 "/emploi/coordinateur-coordinatrice-du-departement-croisieres-papeete-834466": {
 "first": "2026-10-31",
@@ -2399,6 +2549,11 @@
 "fp": "818f0cca25200475",
 "lastmod": "2026-11-27"
 },
+"/emploi/cuisinier-cuisiniere-en-cuisine-chinoise-papeete-835674": {
+"first": "2026-12-17",
+"fp": "6d84bcb40740f886",
+"lastmod": "2026-12-17"
+},
 "/emploi/cuisinier-cuisiniere-en-cuisine-chinoise-pirae-834978": {
 "first": "2026-11-20",
 "fp": "70c2472965c05457",
@@ -2439,10 +2594,20 @@
 "fp": "188637680a9f6440",
 "lastmod": "2026-11-06"
 },
+"/emploi/cuisinier-cuisiniere-punaauia-835694": {
+"first": "2026-12-17",
+"fp": "188637680a9f6440",
+"lastmod": "2026-12-17"
+},
 "/emploi/demi-chef-de-partie-en-patisserie-vaitape-834418": {
 "first": "2026-10-31",
 "fp": "ea43c1a52c9a8139",
 "lastmod": "2026-11-06"
+},
+"/emploi/demi-chef-de-rang-barman-junior-anau-835734": {
+"first": "2026-12-17",
+"fp": "0db79af550e6a4c4",
+"lastmod": "2026-12-17"
 },
 "/emploi/dessinateur-dessinatrice-autocad-papeete-834541": {
 "first": "2026-11-06",
@@ -2514,6 +2679,11 @@
 "fp": "9447361616a9f29f",
 "lastmod": "2026-12-11"
 },
+"/emploi/directeur-directrice-daccueil-collectif-de-mineurs-acm-papetoai-835707": {
+"first": "2026-12-17",
+"fp": "d2dfbcb6c77af656",
+"lastmod": "2026-12-17"
+},
 "/emploi/directeur-directrice-de-centre-de-vacances-faaa-835022": {
 "first": "2026-11-20",
 "fp": "fee0bfba612e0571",
@@ -2554,10 +2724,20 @@
 "fp": "1e1e1fbe4bef4ede",
 "lastmod": "2026-11-06"
 },
+"/emploi/directeur-directrice-du-cfppa-de-moorea-papetoai-835647": {
+"first": "2026-12-17",
+"fp": "36dcfad927c6d2a0",
+"lastmod": "2026-12-17"
+},
 "/emploi/directeur-industriel-directrice-industrielle-de-scierie-papeete-834733": {
 "first": "2026-11-12",
 "fp": "f0cd4fe3cfe8db4c",
 "lastmod": "2026-11-12"
+},
+"/emploi/econome-gestionnaire-de-stocks-en-hotellerie-anau-835644": {
+"first": "2026-12-17",
+"fp": "cbed28f4d5eb770e",
+"lastmod": "2026-12-17"
 },
 "/emploi/educateur-familial-educatrice-familiale-papara-833954": {
 "first": "2026-10-15",
@@ -2588,6 +2768,11 @@
 "first": "2026-11-06",
 "fp": "710fef7d950d8471",
 "lastmod": "2026-11-06"
+},
+"/emploi/electricien-electricienne-de-chantier-papeete-835769": {
+"first": "2026-12-17",
+"fp": "710fef7d950d8471",
+"lastmod": "2026-12-17"
 },
 "/emploi/electricien-electricienne-du-batiment-arue-833997": {
 "first": "2026-10-15",
@@ -2648,6 +2833,16 @@
 "first": "2026-10-31",
 "fp": "e4eba9544424e64f",
 "lastmod": "2026-11-06"
+},
+"/emploi/employe-employee-de-rayon-produits-alimentaires-faaa-835650": {
+"first": "2026-12-17",
+"fp": "98a2f6cf336e6f93",
+"lastmod": "2026-12-17"
+},
+"/emploi/employe-employee-de-rayon-produits-alimentaires-punaauia-835648": {
+"first": "2026-12-17",
+"fp": "32e1381e9be251c5",
+"lastmod": "2026-12-17"
 },
 "/emploi/employe-employee-de-rayon-produits-alimentaires-teavaro-835536": {
 "first": "2026-12-11",
@@ -2749,6 +2944,11 @@
 "fp": "c54358454647b54c",
 "lastmod": "2026-12-04"
 },
+"/emploi/fleuriste-papeete-835645": {
+"first": "2026-12-17",
+"fp": "a1aa031d688f8b35",
+"lastmod": "2026-12-17"
+},
 "/emploi/frigoriste-anau-834447": {
 "first": "2026-10-31",
 "fp": "dcf58a6e6d6c0d29",
@@ -2764,6 +2964,11 @@
 "fp": "9e0b84a97502ec8c",
 "lastmod": "2026-11-06"
 },
+"/emploi/gestionnaire-administratif-administrative-decole-doctorale-punaauia-835684": {
+"first": "2026-12-17",
+"fp": "21d74d67222db44b",
+"lastmod": "2026-12-17"
+},
 "/emploi/gestionnaire-administratif-administrative-du-secteur-pnc-faaa-834821": {
 "first": "2026-11-12",
 "fp": "f10b0a538af53c85",
@@ -2778,6 +2983,16 @@
 "first": "2026-11-27",
 "fp": "231765bef7b0fcb2",
 "lastmod": "2026-11-27"
+},
+"/emploi/gestionnaire-de-scolarite-a-luniversite-punaauia-835623": {
+"first": "2026-12-17",
+"fp": "e96c9e18408e2915",
+"lastmod": "2026-12-17"
+},
+"/emploi/gestionnaire-locatif-locative-papeete-835732": {
+"first": "2026-12-17",
+"fp": "625a878df6304552",
+"lastmod": "2026-12-17"
 },
 "/emploi/gestionnaire-paie-et-administration-du-personnel-faanui-834236": {
 "first": "2026-10-22",
@@ -2844,6 +3059,11 @@
 "fp": "074bde45e13d84ed",
 "lastmod": "2026-11-27"
 },
+"/emploi/greffeur-greffeuse-de-nacres-apataki-835731": {
+"first": "2026-12-17",
+"fp": "074bde45e13d84ed",
+"lastmod": "2026-12-17"
+},
 "/emploi/greffeur-greffeuse-de-nacres-arutua-834477": {
 "first": "2026-10-31",
 "fp": "7471fe84aa803278",
@@ -2863,6 +3083,11 @@
 "first": "2026-10-31",
 "fp": "8acbb2e87ae8f9fa",
 "lastmod": "2026-11-06"
+},
+"/emploi/greffeur-greffeuse-de-nacres-uturoa-835699": {
+"first": "2026-12-17",
+"fp": "70c5d7ddc6968965",
+"lastmod": "2026-12-17"
 },
 "/emploi/greffeur-greffeuse-dhuitres-perlieres-ahe-834036": {
 "first": "2026-10-15",
@@ -3029,6 +3254,11 @@
 "fp": "45994825eacfa3d2",
 "lastmod": "2026-11-06"
 },
+"/emploi/livreur-livreuse-de-repas-de-nuit-papeete-835727": {
+"first": "2026-12-17",
+"fp": "a8ffe2551446e039",
+"lastmod": "2026-12-17"
+},
 "/emploi/livreur-livreuse-mataiea-834830": {
 "first": "2026-11-12",
 "fp": "808a78b83f0d8bba",
@@ -3113,6 +3343,16 @@
 "first": "2026-11-20",
 "fp": "bb01ba4097086fbd",
 "lastmod": "2026-11-20"
+},
+"/emploi/maitre-de-conferences-contractuel-contractuelle-en-sciences-de-gestion-punaauia-": {
+"first": "2026-12-17",
+"fp": "77e0f2c0d682ead2",
+"lastmod": "2026-12-17"
+},
+"/emploi/maitre-de-conferences-contractuel-contractuelle-en-sciences-economiques-punaauia": {
+"first": "2026-12-17",
+"fp": "fdb25e194cc4241f",
+"lastmod": "2026-12-17"
 },
 "/emploi/maitre-maitresse-dhotel-faaa-834097": {
 "first": "2026-10-15",
@@ -3279,6 +3519,11 @@
 "fp": "1be4250af2464af4",
 "lastmod": "2026-11-06"
 },
+"/emploi/mecanicien-mecanicienne-dieseliste-papeete-835649": {
+"first": "2026-12-17",
+"fp": "2a13ce9c2621742a",
+"lastmod": "2026-12-17"
+},
 "/emploi/mecanicien-mecanicienne-en-materiels-de-parcs-et-jardins-punaauia-834247": {
 "first": "2026-10-22",
 "fp": "e458dce076143821",
@@ -3288,6 +3533,11 @@
 "first": "2026-11-20",
 "fp": "129898da52184beb",
 "lastmod": "2026-11-20"
+},
+"/emploi/medecin-cardiologue-praticien-hospitalier-pirae-835695": {
+"first": "2026-12-17",
+"fp": "4f5270b9031e1b6e",
+"lastmod": "2026-12-17"
 },
 "/emploi/medecin-du-travail-praticien-hospitalier-pirae-834687": {
 "first": "2026-11-06",
@@ -3333,6 +3583,11 @@
 "first": "2026-10-19",
 "fp": "3fe54ce060937fd9",
 "lastmod": "2026-11-06"
+},
+"/emploi/officier-officiere-pilote-de-ligne-opl-faaa-835763": {
+"first": "2026-12-17",
+"fp": "036feb8814c3e573",
+"lastmod": "2026-12-17"
 },
 "/emploi/operateur-operatrice-de-distillerie-et-accueil-boutique-rangiroa-834775": {
 "first": "2026-11-12",
@@ -3594,6 +3849,16 @@
 "fp": "9b7c2f12edcbf367",
 "lastmod": "2026-11-06"
 },
+"/emploi/preparateur-preparatrice-de-commandes-faaa-835691": {
+"first": "2026-12-17",
+"fp": "7798a0094b4e4ed3",
+"lastmod": "2026-12-17"
+},
+"/emploi/preparateur-preparatrice-de-commandes-faaa-835729": {
+"first": "2026-12-17",
+"fp": "7798a0094b4e4ed3",
+"lastmod": "2026-12-17"
+},
 "/emploi/preparateur-preparatrice-de-vehicules-doccasion-papeete-835032": {
 "first": "2026-11-20",
 "fp": "c36316002404b336",
@@ -3764,10 +4029,20 @@
 "fp": "eab46e9445e84cad",
 "lastmod": "2026-12-11"
 },
+"/emploi/responsable-de-roulotte-papeete-835622": {
+"first": "2026-12-17",
+"fp": "e6850367cc48f291",
+"lastmod": "2026-12-17"
+},
 "/emploi/responsable-de-site-de-compostage-et-de-valorisation-des-dechets-verts-papeete-8": {
 "first": "2026-12-11",
 "fp": "77025cfaca5ff2fc",
 "lastmod": "2026-12-11"
+},
+"/emploi/responsable-de-spa-faaa-835675": {
+"first": "2026-12-17",
+"fp": "f50025163d2448cc",
+"lastmod": "2026-12-17"
 },
 "/emploi/responsable-de-spa-faanui-835503": {
 "first": "2026-12-11",
@@ -3849,6 +4124,11 @@
 "fp": "1e387f5b710ba0d3",
 "lastmod": "2026-11-06"
 },
+"/emploi/responsable-marketing-et-commercial-papeete-835689": {
+"first": "2026-12-17",
+"fp": "07bd031ced8716d7",
+"lastmod": "2026-12-17"
+},
 "/emploi/responsable-marketing-et-communication-papeete-834712": {
 "first": "2026-11-12",
 "fp": "df13f21ae91206be",
@@ -3868,6 +4148,11 @@
 "first": "2026-10-22",
 "fp": "454fd4931da3e504",
 "lastmod": "2026-11-06"
+},
+"/emploi/second-seconde-de-cuisine-nunue-835766": {
+"first": "2026-12-17",
+"fp": "d9c5beb598ffdfca",
+"lastmod": "2026-12-17"
 },
 "/emploi/second-seconde-de-cuisine-papeete-835040": {
 "first": "2026-11-20",
@@ -3989,6 +4274,11 @@
 "fp": "e793f1b4ead30657",
 "lastmod": "2026-11-12"
 },
+"/emploi/secretaire-polyvalent-polyvalente-papeete-835704": {
+"first": "2026-12-17",
+"fp": "e793f1b4ead30657",
+"lastmod": "2026-12-17"
+},
 "/emploi/secretaire-polyvalent-polyvalente-pirae-834076": {
 "first": "2026-10-15",
 "fp": "e99e578a066bebd4",
@@ -4109,6 +4399,11 @@
 "fp": "959d379c269a12c9",
 "lastmod": "2026-11-06"
 },
+"/emploi/steward-hotesse-de-transport-maritime-papeete-835683": {
+"first": "2026-12-17",
+"fp": "c6b9e8652245873c",
+"lastmod": "2026-12-17"
+},
 "/emploi/superviseur-superviseuse-de-la-coordination-des-operations-aeroportuaires-faaa-8": {
 "first": "2026-12-04",
 "fp": "09012520dcd68a96",
@@ -4128,6 +4423,11 @@
 "first": "2026-11-06",
 "fp": "e5545e041dec1860",
 "lastmod": "2026-11-06"
+},
+"/emploi/technicien-applicateur-technicienne-applicatrice-en-lutte-antiparasitaire-mahina": {
+"first": "2026-12-17",
+"fp": "493631cba60841fc",
+"lastmod": "2026-12-17"
 },
 "/emploi/technicien-manuvre-polyvalent-technicienne-manuvre-polyvalente-punaauia-835374": {
 "first": "2026-12-11",
@@ -4364,10 +4664,20 @@
 "fp": "38f89eb95ea6ee91",
 "lastmod": "2026-11-06"
 },
+"/emploi/vendeur-conseil-vendeuse-conseil-faaa-835692": {
+"first": "2026-12-17",
+"fp": "6a793ef07a523fab",
+"lastmod": "2026-12-17"
+},
 "/emploi/vendeur-itinerant-vendeuse-itinerante-automobile-faaa-835136": {
 "first": "2026-11-27",
 "fp": "05c35c7f461e4c8a",
 "lastmod": "2026-11-27"
+},
+"/emploi/vendeur-livreur-vendeuse-livreuse-de-plats-cuisines-faaa-835652": {
+"first": "2026-12-17",
+"fp": "5218ef78783188d1",
+"lastmod": "2026-12-17"
 },
 "/emploi/vendeur-manutentionnaire-vendeuse-manutentionnaire-papeete-835097": {
 "first": "2026-11-27",
@@ -4403,6 +4713,11 @@
 "first": "2026-11-06",
 "fp": "7ef59294538e9d4e",
 "lastmod": "2026-11-06"
+},
+"/emploi/vendeur-vendeuse-en-bijouterie-papeete-835687": {
+"first": "2026-12-17",
+"fp": "e7827d37f2fdd8be",
+"lastmod": "2026-12-17"
 },
 "/emploi/vendeur-vendeuse-en-bijouterie-parlant-japonais-papeete-835049": {
 "first": "2026-11-20",
@@ -4511,8 +4826,8 @@
 },
 "/evenements-en-cours": {
 "first": "2026-10-01",
-"fp": "91a36957d1d8ba44",
-"lastmod": "2026-11-06"
+"fp": "4b275b52e84f4958",
+"lastmod": "2026-12-17"
 },
 "/evenements-en-cours/1-2-3-jentreprends-initiation-a-la-creation-dentreprise": {
 "first": "2026-10-01",
@@ -4543,6 +4858,11 @@
 "first": "2026-10-01",
 "fp": "32f219b60bfeadb5",
 "lastmod": "2026-11-06"
+},
+"/evenements-en-cours/ateliers-de-brassage-fare-pia-by-hoa-2027": {
+"first": "2026-12-17",
+"fp": "c9dfe46c54993459",
+"lastmod": "2026-12-17"
 },
 "/evenements-en-cours/bass-lines-avec-t-unit-a-la-brasserie-hoa": {
 "first": "2026-11-20",
@@ -4584,10 +4904,20 @@
 "fp": "6ce25c2624dc68c8",
 "lastmod": "2026-11-06"
 },
+"/evenements-en-cours/christmas-night-de-lac-excelsior-arue-a-la-brasserie-hoa": {
+"first": "2026-12-17",
+"fp": "c082ef5ee32916a6",
+"lastmod": "2026-12-17"
+},
 "/evenements-en-cours/concert-de-la-paix": {
 "first": "2026-10-01",
 "fp": "76ad5fffe837104d",
 "lastmod": "2026-11-06"
+},
+"/evenements-en-cours/crepuscule-by-hoa-avec-croutcho-et-the-beast": {
+"first": "2026-12-17",
+"fp": "47a13a5aa3c8e3f5",
+"lastmod": "2026-12-17"
 },
 "/evenements-en-cours/cross-triathlon-datimaono-2026": {
 "first": "2026-10-01",
@@ -4719,10 +5049,20 @@
 "fp": "a1598c664b4ac284",
 "lastmod": "2026-11-06"
 },
+"/evenements-en-cours/la-boum-annees-90-et-2000-a-la-brasserie-hoa": {
+"first": "2026-12-17",
+"fp": "c4fa79b343cc92e0",
+"lastmod": "2026-12-17"
+},
 "/evenements-en-cours/la-fete-de-lenergie-2026": {
 "first": "2026-10-01",
 "fp": "ac382d6915e8247c",
 "lastmod": "2026-11-06"
+},
+"/evenements-en-cours/la-reine-des-neiges-celebration-comedie-musicale": {
+"first": "2026-12-17",
+"fp": "3b69ab385b2d447e",
+"lastmod": "2026-12-17"
 },
 "/evenements-en-cours/labribus": {
 "first": "2026-10-01",
@@ -4749,10 +5089,20 @@
 "fp": "4fb07ceb83fc965b",
 "lastmod": "2026-11-06"
 },
+"/evenements-en-cours/les-vilaines-cabaret-au-petit-theatre": {
+"first": "2026-12-17",
+"fp": "6363c30b1990a528",
+"lastmod": "2026-12-17"
+},
 "/evenements-en-cours/lever-des-pleiades-a-lembouchure-de-la-papenoo": {
 "first": "2026-11-20",
 "fp": "2df38903d872c314",
 "lastmod": "2026-11-20"
+},
+"/evenements-en-cours/lion-le-roi-est-de-retour-comedie-musicale": {
+"first": "2026-12-17",
+"fp": "59d17e33d6058648",
+"lastmod": "2026-12-17"
 },
 "/evenements-en-cours/mahana-pae-journee-de-la-tiare-tahiti": {
 "first": "2026-10-01",
@@ -4874,10 +5224,20 @@
 "fp": "5fbbcaab87ccbc2a",
 "lastmod": "2026-12-04"
 },
+"/evenements-en-cours/paka-issore-en-concert-aux-3-brasseurs": {
+"first": "2026-12-17",
+"fp": "f0613f5045b8d7a5",
+"lastmod": "2026-12-17"
+},
 "/evenements-en-cours/papeete-market-street": {
 "first": "2026-10-01",
 "fp": "e9357580f108ea7a",
 "lastmod": "2026-11-06"
+},
+"/evenements-en-cours/papehau-en-concert-aux-3-brasseurs": {
+"first": "2026-12-17",
+"fp": "c4983d89133d6e27",
+"lastmod": "2026-12-17"
 },
 "/evenements-en-cours/perea-tama-ateliers-de-vacances": {
 "first": "2026-10-01",
@@ -4889,10 +5249,20 @@
 "fp": "b4e05c84bc1c9c7d",
 "lastmod": "2026-11-06"
 },
+"/evenements-en-cours/portes-ouvertes-arts-martiaux-avec-rapa-atea-et-te-aro-mma": {
+"first": "2026-12-17",
+"fp": "51b18736c33cb2b0",
+"lastmod": "2026-12-17"
+},
 "/evenements-en-cours/rauti-tumu-maohi-atelier-matarii": {
 "first": "2026-10-01",
 "fp": "644c49372dc6bb17",
 "lastmod": "2026-11-06"
+},
+"/evenements-en-cours/red-purple-en-sunset-live-a-bord-du-mokai-vaka": {
+"first": "2026-12-17",
+"fp": "91b6270b8d39930f",
+"lastmod": "2026-12-17"
 },
 "/evenements-en-cours/rehe-sound-en-concert-au-ute-ute": {
 "first": "2026-10-01",
@@ -4968,6 +5338,11 @@
 "first": "2026-10-01",
 "fp": "28838ea432ad108d",
 "lastmod": "2026-11-06"
+},
+"/evenements-en-cours/soiree-musique-instrumentale-a-la-brasserie-hoa": {
+"first": "2026-12-17",
+"fp": "ef7e34a095b1dd3e",
+"lastmod": "2026-12-17"
 },
 "/evenements-en-cours/soiree-pop-up-des-createurs-du-fenua-a-la-brasserie-hoa": {
 "first": "2026-12-11",
@@ -5064,20 +5439,45 @@
 "fp": "002869a44a3aa89b",
 "lastmod": "2026-11-06"
 },
+"/evenements-en-cours/te-hau-nui-a-la-bringue-du-vendredi-des-3-brasseurs": {
+"first": "2026-12-17",
+"fp": "4e2c42d39d59e7c9",
+"lastmod": "2026-12-17"
+},
 "/evenements-en-cours/te-noera-a-te-rimai-lartisanat-traditionnel-au-salon-de-noel": {
 "first": "2026-12-11",
 "fp": "14c0b971340c3367",
 "lastmod": "2026-12-11"
+},
+"/evenements-en-cours/tere-faaati-ia-tahiti-nui-le-tour-de-lile-en-truck": {
+"first": "2026-12-17",
+"fp": "9c6c8dd10cac013d",
+"lastmod": "2026-12-17"
+},
+"/evenements-en-cours/tere-haavinivini-tour-gourmand-des-douceurs-du-fenua": {
+"first": "2026-12-17",
+"fp": "82b0b25c37b8aae4",
+"lastmod": "2026-12-17"
 },
 "/evenements-en-cours/tere-himene-te-hono-utuafare-finale-du-karaoke-familial": {
 "first": "2026-12-11",
 "fp": "490db428271f0a3c",
 "lastmod": "2026-12-11"
 },
+"/evenements-en-cours/tere-i-te-fenua-aihere-escapade-sur-la-presquile": {
+"first": "2026-12-17",
+"fp": "96b1236e1d3985dd",
+"lastmod": "2026-12-17"
+},
 "/evenements-en-cours/tere-matarii-i-nia": {
 "first": "2026-10-01",
 "fp": "c1b7f714416c41db",
 "lastmod": "2026-11-06"
+},
+"/evenements-en-cours/tere-na-tua-tahiti-vue-de-la-mer-en-catamaran": {
+"first": "2026-12-17",
+"fp": "e587a59c25bede7b",
+"lastmod": "2026-12-17"
 },
 "/evenements-en-cours/tere-na-uta-tahiti-en-4x4": {
 "first": "2026-10-01",
@@ -5108,6 +5508,11 @@
 "first": "2026-10-01",
 "fp": "fe78ce62e9fe8795",
 "lastmod": "2026-11-06"
+},
+"/evenements-en-cours/verua-en-concert-aux-3-brasseurs": {
+"first": "2026-12-17",
+"fp": "a7bf19c0ba4c7a27",
+"lastmod": "2026-12-17"
 },
 "/evenements-en-cours/vigie-a-terre-observer-les-baleines-avec-oceania": {
 "first": "2026-10-01",
@@ -5731,8 +6136,8 @@
 },
 "/immobilier-offres": {
 "first": "2026-10-01",
-"fp": "d8934d6a4da939b7",
-"lastmod": "2026-11-06"
+"fp": "7f9c07616396fbc5",
+"lastmod": "2026-12-17"
 },
 "/immobilier-offres/appartement-f1-%c3%a0-proximit%c3%a9-de-cardella-et-du-lyc%c3%a9e-lamenais": {
 "first": "2026-11-06",
@@ -9834,10 +10239,20 @@
 "fp": "4d79e2a57f9e056e",
 "lastmod": "2026-11-06"
 },
+"/taravao/numerique-communication": {
+"first": "2026-12-17",
+"fp": "72a3e526f62cb662",
+"lastmod": "2026-12-17"
+},
 "/taravao/services-aux-entreprises-b2b": {
 "first": "2026-10-14",
 "fp": "8ea7b544cbbd1c40",
 "lastmod": "2026-11-06"
+},
+"/taravao/services-aux-entreprises-b2b/niua-web-agency": {
+"first": "2026-12-17",
+"fp": "8808bc43431c8083",
+"lastmod": "2026-12-17"
 },
 "/taravao/services-aux-entreprises-b2b/tahiti-pixel": {
 "first": "2026-10-01",
@@ -10261,8 +10676,8 @@
 },
 "/vehicules": {
 "first": "2026-10-01",
-"fp": "e902c38092d40770",
-"lastmod": "2026-11-06"
+"fp": "c481294d1334f303",
+"lastmod": "2026-12-17"
 },
 "/vehicules/%c3%a0-vendre-ssangyong-korando-2016": {
 "first": "2026-11-12",
